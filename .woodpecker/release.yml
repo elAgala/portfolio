@@ -24,7 +24,7 @@ steps:
 
   # The image digest pins the reviewed platform catalog, compiler and release policy.
   - name: release-commit-image
-    image: ghcr.io/agala-labs/ansible-runner@sha256:ebe67efc85f6126bfb4d623b94cbba68fcd94a145819bf36312dea0ec4c03cb2
+    image: ghcr.io/agala-labs/ansible-runner@sha256:e8b9d3c945e5537dc31c8a68b9d14ed6020509a62ee424c5c7fc78f9dfade803
     environment:
       AGALA_RUNNER_MODE: k3s-release
       RELEASE_SERVICE: portfolio-site
